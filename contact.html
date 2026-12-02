@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Reservations | Savanna Brew Café</title>
+  <meta name="description" content="Reserve a table at Savanna Brew Café, 14 Coffee Lane, Westlands, Nairobi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo-link" href="index.html">
+        <img src="images/logo.png" alt="Savanna Brew, brewed in Kenya" width="200" height="60">
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="menu.html">Menu</a></li>
+          <li><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li><a class="nav-link" href="events.html">Events</a></li>
+          <li><a class="nav-link" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-section">
+      <div class="wrap">
+        <h1>Contact and reservations</h1>
+        <p class="lede">Send an enquiry or hold a table for your group. The form comes first on a phone so you can book without scrolling past the map.</p>
+
+        <div class="contact-layout">
+          <section class="form-panel" aria-labelledby="reserve-heading">
+            <h2 id="reserve-heading">Reserve a table</h2>
+            <form class="reserve-form" id="reservation-form" action="contact.html" method="post">
+              <div class="field">
+                <label for="guest-name">Full name</label>
+                <input type="text" id="guest-name" name="guest-name" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="guest-email">Email</label>
+                <input type="email" id="guest-email" name="guest-email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="guest-phone">Phone</label>
+                <input type="tel" id="guest-phone" name="guest-phone" autocomplete="tel">
+              </div>
+              <div class="form-split">
+                <div class="field">
+                  <label for="visit-date">Date</label>
+                  <input type="date" id="visit-date" name="visit-date" required>
+                </div>
+                <div class="field">
+                  <label for="visit-time">Time</label>
+                  <input type="time" id="visit-time" name="visit-time" required>
+                </div>
+              </div>
+              <div class="field">
+                <label for="guests">Number of guests</label>
+                <select id="guests" name="guests">
+                  <option value="1">1</option>
+                  <option value="2" selected>2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5">5</option>
+                  <option value="6">6</option>
+                  <option value="7">7</option>
+                  <option value="8">8</option>
+                  <option value="9">9</option>
+                  <option value="10">10</option>
+                </select>
+              </div>
+              <fieldset>
+                <legend>Occasion</legend>
+                <div class="choice-row">
+                  <div>
+                    <input type="radio" id="occasion-casual" name="occasion" value="Casual" checked>
+                    <label for="occasion-casual">Casual</label>
+                  </div>
+                  <div>
+                    <input type="radio" id="occasion-birthday" name="occasion" value="Birthday">
+                    <label for="occasion-birthday">Birthday</label>
+                  </div>
+                  <div>
+                    <input type="radio" id="occasion-business" name="occasion" value="Business">
+                    <label for="occasion-business">Business</label>
+                  </div>
+                </div>
+              </fieldset>
+              <div class="field">
+                <label for="requests">Special requests</label>
+                <textarea id="requests" name="requests" rows="5"></textarea>
+              </div>
+              <button class="btn" type="submit">Request this table</button>
+              <p class="form-note">This is a practice form with no booking script behind it. Name, email, date and time are required, so the browser will ask for them if they are left empty.</p>
+            </form>
+          </section>
+
+          <aside class="info-panel">
+            <h2>Find us</h2>
+            <ul class="contact-list">
+              <li>Address: 14 Coffee Lane, Westlands, Nairobi</li>
+              <li>Phone: <a href="tel:+254700123456">+254 700 123 456</a></li>
+              <li>Email: <a href="mailto:hello@savannabrew.example">hello@savannabrew.example</a></li>
+              <li>Social: Instagram @savannabrew, Facebook /savannabrewcafe</li>
+            </ul>
+            <p>
+              <a href="https://www.instagram.com/savannabrew" target="_blank" rel="noopener noreferrer">Open Instagram</a>
+              ·
+              <a href="https://www.facebook.com/savannabrewcafe" target="_blank" rel="noopener noreferrer">Open Facebook</a>
+            </p>
+
+            <h2>Opening hours</h2>
+            <div class="table-wrap">
+              <table class="menu-table hours-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Day</th>
+                    <th scope="col">Hours</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Monday to Friday</th>
+                    <td>7:00 AM to 9:00 PM</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Saturday</th>
+                    <td>8:00 AM to 10:00 PM</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Sunday</th>
+                    <td>9:00 AM to 6:00 PM</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h2>Map</h2>
+            <iframe class="map-frame" title="Map of Westlands, Nairobi" src="https://www.openstreetmap.org/export/embed.html?bbox=36.790%2C-1.280%2C36.830%2C-1.250&amp;layer=mapnik&amp;marker=-1.267%2C36.811"></iframe>
+            <p><a href="https://www.openstreetmap.org/?mlat=-1.267&amp;mlon=36.811#map=15/-1.267/36.811" target="_blank" rel="noopener noreferrer">Open a larger map of Westlands</a></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <section>
+        <h2>Visit us</h2>
+        <address>
+          <span class="address-line">14 Coffee Lane</span>
+          <span class="address-line">Westlands, Nairobi</span>
+        </address>
+        <p><a href="tel:+254700123456">+254 700 123 456</a></p>
+        <p><a href="mailto:hello@savannabrew.example">hello@savannabrew.example</a></p>
+      </section>
+      <section>
+        <h2>Opening hours</h2>
+        <ul class="footer-list">
+          <li>Monday to Friday: 7:00 AM to 9:00 PM</li>
+          <li>Saturday: 8:00 AM to 10:00 PM</li>
+          <li>Sunday: 9:00 AM to 6:00 PM</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Follow along</h2>
+        <ul class="footer-list">
+          <li><a href="https://www.instagram.com/savannabrew" target="_blank" rel="noopener noreferrer">Instagram @savannabrew</a></li>
+          <li><a href="https://www.facebook.com/savannabrewcafe" target="_blank" rel="noopener noreferrer">Facebook /savannabrewcafe</a></li>
+          <li><a href="events.html">This month's events</a></li>
+        </ul>
+      </section>
+    </div>
+    <p class="copyright">© 2026 Savanna Brew Café. All rights reserved.</p>
+  </footer>
+</body>
+</html>
